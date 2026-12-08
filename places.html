@@ -1,51 +1,100 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tourist Places of Barishal</title>
-    <style>
-        *{box-sizing:border-box;margin:0;padding:0;font-family:Arial,sans-serif;}
-        body{background:#f0f8f0;color:#222;line-height:1.6;}
-        header{background:#006a4e;color:white;padding:22px;text-align:center;}
-        nav{background:#222;padding:12px;text-align:center;}
-        nav a{color:#fff;margin:0 12px;text-decoration:none;}
-        nav a:hover{color:#88e0aa;}
-        .container{max-width:1000px;margin:30px auto;padding:20px;background:#fff;border-radius:8px;box-shadow:0 0 8px #0002;}
-        .card{border:1px solid #ddd;padding:16px;margin:12px;border-radius:6px;}
-        .card a{color:#006a4e;font-weight:bold;text-decoration:none;}
-        footer{text-align:center;padding:15px;background:#222;color:#fff;margin-top:30px;}
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Places to Visit in Barishal | Barishal</title>
+<style>
+:root{--ink:#0f2e2e;--river:#14494a;--mist:#e8f1ee;--paddy:#5d8a3a;--crab:#c0392b;--line:#c3d5cf;--soft:#3b5a58}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.6 "Segoe UI",system-ui,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--mist)}
+a{color:var(--river)}
+a:focus-visible{outline:3px solid #f2b705;outline-offset:3px}
+.top,.hero{background:var(--river);color:#fff}
+.bar{max-width:1040px;margin:auto;padding:14px 20px;display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.18)}
+.brand,h1,.card h2{font-family:Palatino,"Palatino Linotype","Book Antiqua",Georgia,serif}
+.brand{font-size:1.5rem;font-weight:700;color:#fff;text-decoration:none}
+nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 20px}
+nav ul a{color:#cfe8e1;text-decoration:none;padding:4px 0;border-bottom:2px solid transparent}
+nav ul a:hover,nav ul a[aria-current]{color:#fff;border-bottom-color:var(--crab)}
+.hero .in{max-width:1040px;margin:auto;padding:28px 20px 40px}
+.crumbs{font-size:.92rem;color:#bfe0d8;margin:0 0 12px}
+.crumbs a{color:#fff}
+h1{font-size:clamp(2.1rem,5.5vw,3.4rem);line-height:1.1;margin:0 0 14px}
+.lead{max-width:58ch;font-size:1.15rem;color:#e3f3ee;margin:0}
+.wave{display:block;width:100%;height:44px;margin-top:-1px}
+main{max-width:1040px;margin:auto;padding:24px 20px 48px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:24px}
+.card{background:#fff;border:1px solid var(--line);border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
+.thumb{aspect-ratio:4/3;background:linear-gradient(160deg,#a9d0c6,var(--paddy))}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.txt{padding:14px 18px 18px}
+.card h2{font-size:1.3rem;margin:0 0 6px}
+.card h2 a{text-decoration-thickness:2px;text-underline-offset:4px}
+.card p{margin:0;color:var(--soft)}
+.next{margin-top:36px;padding-top:18px;border-top:2px solid var(--line)}
+.next h2{font-family:Palatino,"Palatino Linotype",Georgia,serif;font-size:1.4rem;margin:0 0 8px}
+.next ul{margin:0;padding-left:20px}
+.next li{margin:4px 0}
+footer{max-width:1040px;margin:auto;padding:18px 20px 32px;border-top:1px solid var(--line);color:var(--soft);font-size:.92rem}
+@media(min-width:720px){.card.wide{flex-direction:row}.card.wide .thumb{flex:1 1 56%;aspect-ratio:auto;min-height:320px}.card.wide .txt{flex:1 1 44%;padding:28px 26px;align-self:center}.card.wide h2{font-size:1.6rem}}
+</style>
 </head>
 <body>
-    <header>
-        <h1>Famous Tourist Places in Barishal</h1>
-    </header>
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="myvillage.html">My Village</a>
-        <a href="school.html">My School</a>
-        <a href="college.html">My College</a>
-        <a href="places.html">Tourist Places</a>
-        <a href="culture.html">Culture & Food</a>
+<header class="top">
+  <div class="bar">
+    <a class="brand" href="index.html">Barishal</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="myvillage.html">My Village</a></li>
+        <li><a href="places.html" aria-current="page">Places</a></li>
+        <li><a href="culture.html">Culture</a></li>
+        <li><a href="college.html">My College</a></li>
+        <li><a href="school.html">My School</a></li>
+      </ul>
     </nav>
-    <div class="container">
-        <div class="card">
-            <h3><a href="kuakata.html">Kuakata Sea Beach (Level 3 Page)</a></h3>
-            <p>Kuakata is famous because you can watch both sunrise and sunset from the same beach. It is a wonderful sea beach in Barishal division.</p>
-        </div>
-        <div class="card">
-            <h3>Other attractions</h3>
-            <ul style="margin-left:20px;">
-                <li>Guthia Baitul Aman Jame Masjid</li>
-                <li>Durga Sagar Dighi</li>
-                <li>Char Kukri-Mukri Wildlife Sanctuary</li>
-                <li>Kirtankhola River</li>
-            </ul>
-        </div>
+  </div>
+</header>
+<div class="hero">
+  <div class="in">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> / <span aria-current="page">Places</span></nav>
+    <h1>Places to Visit in Barishal</h1>
+    <p class="lead">Four places worth a visit: two famous sights on the coast and the river, and two from my own village.</p>
+  </div>
+</div>
+<svg class="wave" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H1200V30C1050 58 900 2 750 30S450 58 300 30S60 10 0 30Z" fill="#14494a"/></svg>
+<main>
+<section class="grid">
+  <article class="card" id="kuakata">
+    <div class="thumb"><img src="images/kuakata_sunrise.jpg" alt="Kuakata Sea Beach at sunrise"></div>
+    <div class="txt">
+      <h2>Kuakata Sea Beach</h2>
+      <p>A wide sandy beach on the Bay of Bengal, known for its sunrise, sunset and red crabs.</p>
     </div>
-    <footer>
-        <p>Website made by Tuhin | For Academic Assignment</p>
-    </footer>
+  </article>
+  <article class="card" id="payra">
+    <div class="thumb"><img src="images/payra_bridge.jpg" alt="Payra Bridge"></div>
+    <div class="txt">
+      <h2>Payra Bridge</h2>
+      <p>A landmark bridge over the Payra River. Cross it for a view of the broad, slow water.</p>
+    </div>
+  </article>
+  <article class="card" id="kali">
+    <div class="thumb"><img src="images/kali_mandir.jpg" alt="Kali Mandir"></div>
+    <div class="txt">
+      <h2><a href="myvillage.html">Kali Mandir</a></h2>
+      <p>A village temple for the goddess Kali, busy during festivals.</p>
+    </div>
+  </article>
+  <article class="card" id="mosque">
+    <div class="thumb"><img src="images/old_mosque.jpg" alt="Old Mosque"></div>
+    <div class="txt">
+      <h2><a href="myvillage.html">Old Mosque</a></h2>
+      <p>A quiet old mosque in my village.</p>
+    </div>
+  </article>
+</section></main>
+<footer>Barishal, Bangladesh. A personal website by Tuhin.</footer>
 </body>
 </html>
