@@ -18,8 +18,6 @@ nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 20
 nav ul a{color:#cfe8e1;text-decoration:none;padding:4px 0;border-bottom:2px solid transparent}
 nav ul a:hover,nav ul a[aria-current]{color:#fff;border-bottom-color:var(--crab)}
 .hero .in{max-width:1040px;margin:auto;padding:28px 20px 40px}
-.crumbs{font-size:.92rem;color:#bfe0d8;margin:0 0 12px}
-.crumbs a{color:#fff}
 h1{font-size:clamp(2.1rem,5.5vw,3.4rem);line-height:1.1;margin:0 0 14px}
 .lead{max-width:58ch;font-size:1.15rem;color:#e3f3ee;margin:0}
 .wave{display:block;width:100%;height:44px;margin-top:-1px}
@@ -32,12 +30,7 @@ main{max-width:1040px;margin:auto;padding:24px 20px 48px}
 .card h2{font-size:1.3rem;margin:0 0 6px}
 .card h2 a{text-decoration-thickness:2px;text-underline-offset:4px}
 .card p{margin:0;color:var(--soft)}
-.next{margin-top:36px;padding-top:18px;border-top:2px solid var(--line)}
-.next h2{font-family:Palatino,"Palatino Linotype",Georgia,serif;font-size:1.4rem;margin:0 0 8px}
-.next ul{margin:0;padding-left:20px}
-.next li{margin:4px 0}
 footer{max-width:1040px;margin:auto;padding:18px 20px 32px;border-top:1px solid var(--line);color:var(--soft);font-size:.92rem}
-@media(min-width:720px){.card.wide{flex-direction:row}.card.wide .thumb{flex:1 1 56%;aspect-ratio:auto;min-height:320px}.card.wide .txt{flex:1 1 44%;padding:28px 26px;align-self:center}.card.wide h2{font-size:1.6rem}}
 </style>
 </head>
 <body>
@@ -56,15 +49,19 @@ footer{max-width:1040px;margin:auto;padding:18px 20px 32px;border-top:1px solid 
     </nav>
   </div>
 </header>
+
 <div class="hero">
   <div class="in">
     <h1>Welcome to Barishal</h1>
     <p class="lead">Barishal is a riverine district of Bangladesh, where rivers and canals shape daily life, from the markets to the way people travel.</p>
   </div>
 </div>
+
 <svg class="wave" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H1200V30C1050 58 900 2 750 30S450 58 300 30S60 10 0 30Z" fill="#14494a"/></svg>
+
 <main>
 <section class="grid">
+
   <article class="card">
     <div class="thumb"><img src="images/kuakata_sunrise.jpg" alt="Sunrise over the sea at Kuakata"></div>
     <div class="txt">
@@ -72,6 +69,7 @@ footer{max-width:1040px;margin:auto;padding:18px 20px 32px;border-top:1px solid 
       <p>On the southern coast, the sun rises straight out of the Bay of Bengal.</p>
     </div>
   </article>
+
   <article class="card">
     <div class="thumb"><img src="images/payra_bridge.jpg" alt="Payra Bridge over the river"></div>
     <div class="txt">
@@ -79,13 +77,15 @@ footer{max-width:1040px;margin:auto;padding:18px 20px 32px;border-top:1px solid 
       <p>A landmark bridge crossing the wide Payra River.</p>
     </div>
   </article>
+
   <article class="card">
-    <div class="thumb"><img src="images/red_crab.jpg" alt="Red crabs on the sand"></div>
+    <div class="thumb"><img src="images/red_crab.jpg" alt="Red crabs on the sand at Kuakata"></div>
     <div class="txt">
       <h2><a href="places.html#kuakata">Red Crabs</a></h2>
       <p>Small red crabs scuttle along the shore and colour the sand.</p>
     </div>
   </article>
+
   <article class="card">
     <div class="thumb"><img src="images/nouka_baich.jpg" alt="Boats racing in Nouka Baich"></div>
     <div class="txt">
@@ -93,9 +93,10 @@ footer{max-width:1040px;margin:auto;padding:18px 20px 32px;border-top:1px solid 
       <p>Long, slim boats race on the river in a favourite local tradition.</p>
     </div>
   </article>
+
 </section>
 </main>
+
 <footer>Barishal, Bangladesh. A personal website by Tuhin.</footer>
 </body>
 </html>
-
