@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tourist Places of Barishal</title>
+    <style>
+        *{box-sizing:border-box;margin:0;padding:0;font-family:Arial,sans-serif;}
+        body{background:#f0f8f0;color:#222;line-height:1.6;}
+        header{background:#006a4e;color:white;padding:22px;text-align:center;}
+        nav{background:#222;padding:12px;text-align:center;}
+        nav a{color:#fff;margin:0 12px;text-decoration:none;}
+        nav a:hover{color:#88e0aa;}
+        .container{max-width:1000px;margin:30px auto;padding:20px;background:#fff;border-radius:8px;box-shadow:0 0 8px #0002;}
+        .card{border:1px solid #ddd;padding:16px;margin:12px;border-radius:6px;}
+        .card a{color:#006a4e;font-weight:bold;text-decoration:none;}
+        footer{text-align:center;padding:15px;background:#222;color:#fff;margin-top:30px;}
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Famous Tourist Places in Barishal</h1>
+    </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="myvillage.html">My Village</a>
+        <a href="school.html">My School</a>
+        <a href="college.html">My College</a>
+        <a href="places.html">Tourist Places</a>
+        <a href="culture.html">Culture & Food</a>
+    </nav>
+    <div class="container">
+        <div class="card">
+            <h3><a href="kuakata.html">Kuakata Sea Beach (Level 3 Page)</a></h3>
+            <p>Kuakata is famous because you can watch both sunrise and sunset from the same beach. It is a wonderful sea beach in Barishal division.</p>
+        </div>
+        <div class="card">
+            <h3>Other attractions</h3>
+            <ul style="margin-left:20px;">
+                <li>Guthia Baitul Aman Jame Masjid</li>
+                <li>Durga Sagar Dighi</li>
+                <li>Char Kukri-Mukri Wildlife Sanctuary</li>
+                <li>Kirtankhola River</li>
+            </ul>
+        </div>
+    </div>
+    <footer>
+        <p>Website made by Tuhin | For Academic Assignment</p>
+    </footer>
+</body>
+</html>

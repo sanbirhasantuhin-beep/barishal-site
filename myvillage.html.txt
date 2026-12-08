@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Village Bagmara, Barthi</title>
+    <style>
+        *{box-sizing:border-box;margin:0;padding:0;font-family:Arial,sans-serif;}
+        body{background:#f0f8f0;color:#222;line-height:1.6;}
+        header{background:#006a4e;color:white;padding:22px;text-align:center;}
+        nav{background:#222;padding:12px;text-align:center;}
+        nav a{color:#fff;margin:0 12px;text-decoration:none;}
+        nav a:hover{color:#88e0aa;}
+        .container{max-width:1000px;margin:30px auto;padding:20px;background:#fff;border-radius:8px;box-shadow:0 0 8px #0002;}
+        .card{border:1px solid #ddd;padding:16px;margin:12px;border-radius:6px;}
+        img{max-width:100%;border-radius:6px;margin:10px 0;}
+        footer{text-align:center;padding:15px;background:#222;color:#fff;margin-top:30px;}
+    </style>
+</head>
+<body>
+    <header>
+        <h1>My Village: Bagmara, Barthi</h1>
+        <p>Under Gournadi Upazila, Barishal</p>
+    </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="myvillage.html">My Village</a>
+        <a href="school.html">My School</a>
+        <a href="college.html">My College</a>
+        <a href="places.html">Tourist Places</a>
+        <a href="culture.html">Culture & Food</a>
+    </nav>
+    <div class="container">
+        <div class="card">
+            <h3>Barathi Kali Mandir</h3>
+            <img src="images/kali_mandir.jpg" alt="Barathi Kali Mandir">
+            <p>Barathi Kali Mandir is a beautiful religious temple in Barthi, Gournadi. Many people come here for worship and festivals. The temple has a big courtyard and beautiful architecture.</p>
+        </div>
+        <div class="card">
+            <h3>Historical Old Brick Mosque</h3>
+            <img src="images/old_mosque.jpg" alt="Old Brick Mosque">
+            <p>This ancient brick mosque is a heritage site of Barishal. It has old domes and traditional Islamic architecture, surrounded by big green trees.</p>
+        </div>
+        <div class="card">
+            <h3>Bagmara Village Life</h3>
+            <p>Bagmara is a quiet rural village. There are ponds, paddy fields, fruit trees, tea stalls and friendly village people. In monsoon, the whole area becomes green and full of river water.</p>
+        </div>
+    </div>
+    <footer>
+        <p>Website made by Tuhin | For Academic Assignment</p>
+    </footer>
+</body>
+</html>
