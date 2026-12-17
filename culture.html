@@ -3,43 +3,132 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Culture & Food of Barishal</title>
+    <title>Culture, Festival & Local Food | Barishal</title>
     <style>
-        *{box-sizing:border-box;margin:0;padding:0;font-family:Arial,sans-serif;}
-        body{background:#f0f8f0;color:#222;line-height:1.6;}
-        header{background:#006a4e;color:white;padding:22px;text-align:center;}
-        nav{background:#222;padding:12px;text-align:center;}
-        nav a{color:#fff;margin:0 12px;text-decoration:none;}
-        nav a:hover{color:#88e0aa;}
-        .container{max-width:1000px;margin:30px auto;padding:20px;background:#fff;border-radius:8px;box-shadow:0 0 8px #0002;}
-        .card{border:1px solid #ddd;padding:16px;margin:12px;border-radius:6px;}
-        footer{text-align:center;padding:15px;background:#222;color:#fff;margin-top:30px;}
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+        .header-banner {
+            background-color: #006837;
+            color: white;
+            text-align: center;
+            padding: 35px 15px;
+            font-size: 2.5rem;
+            font-weight: bold;
+        }
+        nav {
+            background-color: #222;
+            padding: 16px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 12px;
+            font-size: 1.1rem;
+        }
+        nav a:hover {
+            color: #90ee90;
+        }
+        body {
+            background-color: #f0f9ee;
+            padding: 30px 15px;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 0 10px #00000020;
+        }
+        .section-box {
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 25px;
+        }
+        h2 {
+            margin-bottom: 12px;
+            color: #222;
+        }
+        p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            margin-bottom: 18px;
+        }
+        .photo-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 15px;
+        }
+        .photo-grid img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 6px;
+            border: 1px solid #eee;
+        }
+        .photo-caption {
+            text-align: center;
+            margin-top: 6px;
+            font-size: 0.95rem;
+            color: #444;
+        }
     </style>
 </head>
 <body>
-    <header>
-        <h1>Culture, Festival & Local Food</h1>
-    </header>
+    <div class="header-banner">
+        Culture, Festival & Local Food
+    </div>
     <nav>
         <a href="index.html">Home</a>
-        <a href="myvillage.html">My Village</a>
+        <a href="village.html">My Village</a>
         <a href="school.html">My School</a>
         <a href="college.html">My College</a>
-        <a href="places.html">Tourist Places</a>
+        <a href="tourist.html">Tourist Places</a>
         <a href="culture.html">Culture & Food</a>
     </nav>
+
     <div class="container">
-        <div class="card">
-            <h3>Festivals</h3>
+        <!-- Festivals Section with Photos -->
+        <div class="section-box">
+            <h2>Festivals</h2>
             <p>Pahela Boishakh, Eid, Nabanna, Kali Puja, Nouka Baich (boat race) are very popular in Barishal. Bhatiyali folk song is famous here.</p>
+            <div class="photo-grid">
+                <div>
+                    <img src="images/pahela-boishakh.jpg" alt="Pahela Boishakh Barishal">
+                    <div class="photo-caption">Pahela Boishakh</div>
+                </div>
+                <div>
+                    <img src="images/nouka-baich.jpg" alt="Nouka Baich Boat Race">
+                    <div class="photo-caption">Nouka Baich</div>
+                </div>
+            </div>
         </div>
-        <div class="card">
-            <h3>Local Food</h3>
+
+        <!-- Local Food Section with Photos -->
+        <div class="section-box">
+            <h2>Local Food</h2>
             <p>Panta bhat, fresh river fish, piyaju, pitha, sweet guava from Barishal are very famous.</p>
+            <div class="photo-grid">
+                <div>
+                    <img src="images/panta-bhat.jpg" alt="Panta Bhat">
+                    <div class="photo-caption">Panta Bhat</div>
+                </div>
+                <div>
+                    <img src="images/pitha.jpg" alt="Pitha">
+                    <div class="photo-caption">Pitha</div>
+                </div>
+                <div>
+                    <img src="images/river-fish.jpg" alt="Fresh River Fish">
+                    <div class="photo-caption">River Fish</div>
+                </div>
+            </div>
         </div>
     </div>
-    <footer>
-        <p>Website made by Tuhin | For Academic Assignment</p>
-    </footer>
 </body>
 </html>
